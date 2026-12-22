@@ -209,6 +209,7 @@ main > section { margin-top: 3rem; }
 /* ---------- Venture photos ---------- */
 .venture-photo { max-width: var(--measure); margin: 1rem 0 0; }
 .venture-photo .placeholder-photo { aspect-ratio: 3 / 2; }
+.venture-photo figcaption { margin-top: 0.5rem; color: var(--muted); font-size: 0.95rem; }
 
 /* ---------- CV ---------- */
 .cv-download {
