@@ -182,6 +182,18 @@ main > section { margin-top: 3rem; }
 .entry:last-child { margin-bottom: 0; }
 .meta { margin-bottom: 0.5rem; color: var(--muted); }
 
+/* ---------- Click-to-open details ---------- */
+details { max-width: var(--measure); }
+summary {
+  width: fit-content;
+  padding: 0.35rem 0;
+  color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+summary:hover { text-decoration: underline; text-underline-offset: 0.18em; }
+details > p { margin: 0.25rem 0 0; }
+
 /* ---------- Home ---------- */
 .intro {
   display: grid;
