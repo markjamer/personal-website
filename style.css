@@ -206,6 +206,15 @@ main > section { margin-top: 3rem; }
   list-style: none;
 }
 
+.entry-with-photo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 11rem; /* same photo column as the headshot */
+  column-gap: 2.5rem;
+  align-items: start;
+}
+.entry-with-photo img { width: 11rem; aspect-ratio: 3 / 2; object-fit: cover; }
+.entry-with-photo > div > :last-child { margin-bottom: 0; }
+
 /* ---------- Venture photos ---------- */
 .venture-photo { max-width: var(--measure); margin: 1rem 0 0; }
 .venture-photo .placeholder-photo { aspect-ratio: 3 / 2; }
@@ -248,6 +257,8 @@ main > section { margin-top: 3rem; }
 
   .intro { display: block; }
   .intro-photo { margin-top: 1.5rem; }
+  .entry-with-photo { display: block; }
+  .entry-with-photo img { margin-top: 0.75rem; }
 
   /* The "js" class is added by assets/menu.js. Without JavaScript the
      full navigation simply stays visible. */
